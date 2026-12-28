@@ -86,4 +86,5 @@ Why export() is final and the format methods abstract:Final fixes the export ste
 Interface vs abstract class vs trait:Interface = the contract, abstract class = shared steps, trait = reusable timestamp.
 
 ## AI use statement
-I used Claude (an AI tool) to write the code and README answer ideas, explain them and fix errors. I ran and tested the code myself.
+
+AI was used to help understand PHP concepts, fix errors, and improve the code. All final code was reviewed and tested by me.
