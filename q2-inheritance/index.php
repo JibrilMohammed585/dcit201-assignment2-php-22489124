@@ -47,10 +47,6 @@ class FoodItem extends Product
     {
         return $this->expiryDate < $today;
     }
-    public function getSku(): string
-    {
-        return "TEST";
-    }
 
     public function getSummary(): string
     {
