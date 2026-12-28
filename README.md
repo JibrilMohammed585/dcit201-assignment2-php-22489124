@@ -12,31 +12,32 @@ Repository: https://github.com/JibrilMohammed585/DCIT201-assignment2-php-2248912
 
 ## Question 1
 ```
-PASTE OUTPUT
+
 ```
-private vs readonly: YOUR ANSWER
+private vs readonly:Private limits who can access; readonly stops changes after it's set. $studentId is public readonly so anyone can read it but nobody can change it. $scores is private so it can only change through addScore(), which checks each score.
 
 ## Question 2
 ```
-PASTE OUTPUT
-```
-$name vs $sku: YOUR ANSWER
 
-getSku() error and explanation: PASTE AND ANSWER
+```
+$name vs $sku: $name is protected, so child classes can use it; $sku is private to Product.
+
+getSku() error and explanation:Fatal error: Cannot override final method Product::getSku()
+This happens because getSku() is final, so FoodItem can't override it.
 
 ## Question 3
 ```
-PASTE OUTPUT
+
 ```
-How checkout() works, and adding a gift voucher: YOUR ANSWER
+How checkout() works, and adding a gift voucher:Each object runs its own getName() and getFee(). A voucher needs only a new class; checkout() stays the same.
 
 ## Question 4
 ```
-PASTE OUTPUT
-```
-Why export() is final and the format methods abstract: YOUR ANSWER
 
-Interface vs abstract class vs trait: YOUR ANSWER
+```
+Why export() is final and the format methods abstract:Final fixes the export steps; abstract methods make each format supply its own. 
+
+Interface vs abstract class vs trait:Interface = the contract, abstract class = shared steps, trait = reusable timestamp.
 
 ## AI use statement
 AI was used to help understand PHP concepts, fix errors, and improve the code. All final code was reviewed and tested by me.
